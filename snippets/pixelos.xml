@@ -12,6 +12,7 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <project path="build/soong" name="PixelOS-17/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" />
+  <project path="build/blueprint" name="Yugen-AOSP-Staging/platform_build_blueprint" groups="pdk,tradefed" remote="github" />
   <project path="development" name="PixelOS-17/android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
   <project path="device/custom/sepolicy" name="PixelOS-17/android_device_custom_sepolicy" remote="github" />
   <project path="external/avb" name="PixelOS-17/android_external_avb" groups="pdk" remote="github" />
