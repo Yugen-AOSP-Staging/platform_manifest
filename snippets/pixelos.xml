@@ -70,7 +70,7 @@
   <project path="system/zygote" name="PixelOS-17/android_system_zygote" groups="pdk" remote="github" />
   <project path="trusty/user/base" name="PixelOS-17/android_trusty_user_base" groups="trusty,pdk" remote="github" />
   <project path="vendor/lineage" name="PixelOS-17/android_vendor_lineage" remote="github" />
-  <project path="vendor/custom" name="PixelOS-17/android_vendor_custom" remote="github" />
+  <project path="vendor/custom" name="Yugen-AOSP-Staging/platform_vendor_custom" remote="github" />
   <project path="vendor/custom-preference" name="PixelOS-17/android_vendor_custom-preference" remote="github" />
   <project path="vendor/crowdin" name="PixelOS-AOSP/android_vendor_crowdin" remote="github" />
 
