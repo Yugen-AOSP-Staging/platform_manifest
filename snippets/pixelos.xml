@@ -2,7 +2,6 @@
 <manifest>
   <project path="bionic" name="PixelOS-17/android_bionic" groups="pdk" remote="github" />
   <project path="bootable/deprecated-ota" name="PixelOS-17/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="github" />
-  <project path="bootable/recovery" name="PixelOS-17/android_bootable_recovery" groups="pdk" remote="github" />
   <project path="build/make" name="PixelOS-17/android_build" groups="pdk,sysui-studio" remote="github">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -78,6 +77,8 @@
   <project path="vendor/lineage" name="Yugen-AOSP-Staging/platform_vendor_lineage" remote="github" />
   <project path="vendor/custom" name="Yugen-AOSP-Staging/platform_vendor_custom" remote="github" />
   <project path="vendor/pixel/launcher" name="Yugen-AOSP-Staging/proprietary_vendor_pixel_launcher" remote="github" />
+  <project path="bootable/recovery" name="Yugen-AOSP-Staging/platform_bootable_recovery" groups="pdk" remote="github" />
+
 
   
   <!-- Tools -->
