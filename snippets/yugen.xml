@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+ <!-- YugenProject Repos -->
+ <remove-project name="platform/build" />
+ <remove-project name="platform/build/blueprint" />
+ <remove-project name="platform/build/soong" />
+ <remove-project name="platform/packages/modules/adb" />
+ <remove-project name="platform/system/sepolicy" />
+ <remove-project name="platform/packages/apps/Launcher3" />
+ <remove-project name="platform/bootable/recovery" />
+ <remove-project name="platform/packages/apps/ThemePicker" />
+ <remove-project name="platform/packages/apps/WallpaperPicker2" />
+ <remove-project name="platform/frameworks/av" />
+ <remove-project name="platform/system/core" />
+ <remove-project name="platform/system/security" />
+ <remove-project name="platform/frameworks/native" />
+ <remove-project name="platform/packages/apps/Settings" />
+ <remove-project name="platform/frameworks/base" />
+ <remove-project name="platform/external/gptfdisk" />
+ <remove-project name="platform/external/mksh" />
+ <remove-project name="platform/external/e2fsprogs" />
+ <remove-project name="platform/system/fs/fs_mgr" />
+ <remove-project name="platform/system/update_engine" />
+
+
+  <project path="build/make" name="Yugen-AOSP-Staging/platform_build" remote="github" revision="refs/heads/17.2" >
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+   </project>
+ <project path="build/blueprint" name="Yugen-AOSP-Staging/platform_build_blueprint" remote="github" revision="refs/heads/17.2" />
+ <project path="build/soong" name="Yugen-AOSP-Staging/platform_build_soong" remote="github" revision="refs/heads/17.2" />
+ <project path="packages/modules/adb" name="Yugen-AOSP-Staging/platform_packages_modules_adb" groups="pdk" remote="github" revision="refs/heads/17.2" />
+ <project path="device/lineage/sepolicy" name="Yugen-AOSP-Staging/platform_device_lineage_sepolicy" remote="github" revision="refs/heads/17.2" />
+ <project path="system/sepolicy" name="Yugen-AOSP-Staging/platform_system_sepolicy" groups="pdk" remote="github" revision="refs/heads/17.2" />
+ <project path="vendor/lineage" name="Yugen-AOSP-Staging/platform_vendor_lineage" remote="github" revision="refs/heads/17.2" />
+ <project path="vendor/custom" name="Yugen-AOSP-Staging/platform_vendor_custom" remote="github" revision="refs/heads/17.2"/>
+ <project path="vendor/custom-preference" name="Yugen-AOSP-Staging/platform_vendor_custom-preference" remote="github" revision="refs/heads/17.2" />
+ <project path="device/custom/sepolicy" name="Yugen-AOSP-Staging/platform_device_custom_sepolicy" remote="github"  revision="refs/heads/17.2" />
+ <project path="packages/apps/Launcher3" name="Yugen-AOSP-Staging/platform_packages_apps_Launcher3" remote="github"  revision="refs/heads/17.2" />
+ <project path="bootable/recovery" name="Yugen-AOSP-Staging/platform_bootable_recovery" remote="github"  revision="refs/heads/17.2" />
+ <project path="packages/apps/ThemePicker" name="Yugen-AOSP-Staging/platform_packages_apps_ThemePicker" remote="github"  revision="refs/heads/17.2" />
+ <project path="packages/apps/WallpaperPicker2" name="Yugen-AOSP-Staging/platform_packages_apps_WallpaperPicker2" remote="github"  revision="refs/heads/17.2" />
+ <project path="packages/apps/ColumbusService" name="Yugen-AOSP-Staging/platform_packages_apps_ColumbusService" remote="github" revision="refs/heads/17.2" />
+ <project path="packages/apps/ParanoidSense" name="Yugen-AOSP-Staging/platform_packages_apps_ParanoidSense" remote="github" revision="refs/heads/17.2" />
+ <project path="packages/apps/TouchGestures" name="Yugen-AOSP-Staging/platform_packages_apps_TouchGestures" remote="github" revision="refs/heads/17.2" />
+ <project path="frameworks/av" name="Yugen-AOSP-Staging/platform_frameworks_av" remote="github" revision="refs/heads/17.2" />
+ <project path="system/core" name="Yugen-AOSP-Staging/platform_system_core" groups="pdk" remote="github" revision="refs/heads/17.2" />
+ <project path="system/security" name="Yugen-AOSP-Staging/platform_system_security" groups="pdk" remote="github" revision="refs/heads/17.2" />
+ <project path="frameworks/native" name="Yugen-AOSP-Staging/platform_frameworks_native" groups="pdk,sysui-studio" remote="github" revision="refs/heads/17.2" />
+ <project path="packages/apps/Settings" name="Yugen-AOSP-Staging/platform_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github" revision="refs/heads/17.2" />
+ <project path="frameworks/base" name="Yugen-AOSP-Staging/platform_frameworks_base" remote="github" revision="refs/heads/17.2" />
+ <project path="external/gptfdisk" name="Yugen-AOSP-Staging/platform_external_gptfdisk" remote="github" revision="refs/heads/17.2" />
+ <project path="external/mksh" name="Yugen-AOSP-Staging/platform_external_mksh" remote="github" revision="refs/heads/17.2" />
+ <project path="external/e2fsprogs" name="Yugen-AOSP-Staging/platform_external_e2fsprogs" remote="github" revision="refs/heads/17.2" />
+<project path="system/fs/fs_mgr" name="Yugen-AOSP-Staging/platform_system_fs_fs_mgr" remote="github" revision="refs/heads/17.2" />
+ <project path="system/update_engine" name="Yugen-AOSP-Staging/platform_system_update_engine" groups="pdk" remote="github" revision="refs/heads/17.2" />
+
+
+
+
+
+   <project path="vendor/pixel/clocks" name="pixelos-17/proprietary_vendor_pixel_clocks" remote="gitlab" />
+  <project path="vendor/pixel/gms" name="pixelos-17/proprietary_vendor_pixel_gms-17.2" remote="gitlab" />
+  <project path="vendor/pixel/gsans" name="pixelos-17/proprietary_vendor_pixel_gsans" remote="gitlab" />
+  <project path="vendor/pixel/launcher" name="Yugen-AOSP-Staging/vendor_pixel_launcher" remote="github" />
+  <project path="vendor/pixel/sounds" name="pixelos-17/proprietary_vendor_pixel_sounds" remote="gitlab" />
+  <project path="vendor/pixel/themepicker" name="pixelos-17/proprietary_vendor_pixel_themepicker" remote="gitlab" />
+
+
+
+</manifest>
